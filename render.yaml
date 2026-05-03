@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: moba-server
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server/server_ws.py
+    envVars:
+      - key: PORT
+        generateValue: false
